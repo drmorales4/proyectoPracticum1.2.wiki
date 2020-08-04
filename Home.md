@@ -38,15 +38,27 @@ MySQL es un sistema de gestión de bases de datos que cuenta con una doble licen
 
 ## Ejemplo de creación de una base de datos Mysql 
 
-Con Mysql Wordbench podemos crear una scrip para implementar las tablas requerida
+Con Mysql Wordbench podemos crear una scrip para implementar las tablas requeridas.
 
-
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/mysqlword.PNG)
 
 Creación de las tablas. 
 
 Necesitamos una tabla temporal para distribuir los datos de mejor manera en la base de datos:
 
- 
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/temporal.PNG)
+
+Se necesitaron tablas cantón y provincia para complementar las base de datos su creación es de la siguiente manera.
+
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/cantonyprovincia.PNG)
+
+También se necesito la creación del tabla personas con sus respectivas claves primarias y foráneas.
+
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/persona.PNG)
+
+Por ultimo nos vimos con un problema que era separa algunas columnas como por ejemplo el de tabla personas ya que se veía `1- Zamora` para la base de datos modificamos la misma para que quedara `zamora` solamente, utilizamos un Cast para modificar la misma columna provincias, este método sql es algo largo:
+
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/usoCast.PNG)
 
 # Apache Spark
 
