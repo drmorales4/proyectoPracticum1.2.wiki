@@ -60,6 +60,10 @@ Por ultimo nos vimos con un problema que era separa algunas columnas como por ej
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/usoCast.PNG)
 
+Los insert son bastante simples, se puede hacer de la siguiente manera:
+
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/insett.PNG) 
+
 # Apache Spark
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/spark_logo.png)
