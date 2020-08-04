@@ -64,6 +64,12 @@ Los insert son bastante simples, se puede hacer de la siguiente manera:
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/insett.PNG) 
 
+El uso de xampp para inserta todos los datos del archivo CSV, este proceso duro un par de horas este puede ser diferente según el tamaño de la base de datos, esto se realizo por que mysql daba errores al insertar los datos de forma normal, por este motivo xampp fue nuestra mejor opción aquie un ejemplo de como se insertaron los datos de csv la tabla temporal:
+
+
+
+
+
 # Apache Spark
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/spark_logo.png)
