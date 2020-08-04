@@ -36,6 +36,8 @@ MySQL es un sistema de gestión de bases de datos que cuenta con una doble licen
 
 6. Transacciones: Una transacción representa la actuación de diversas operaciones en la base de datos como un dispositivo. El sistema de base de registros avala que todos los procedimientos se establezcan correctamente o ninguna de ellas.
 
+## Ejemplo de creación de una base de datos Mysql 
+
 # Apache Spark
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/spark_logo.png)
