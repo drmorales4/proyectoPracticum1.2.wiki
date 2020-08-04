@@ -38,6 +38,16 @@ MySQL es un sistema de gestión de bases de datos que cuenta con una doble licen
 
 ## Ejemplo de creación de una base de datos Mysql 
 
+Con Mysql Wordbench podemos crear una scrip para implementar las tablas requerida
+
+
+
+Creación de las tablas. 
+
+Necesitamos una tabla temporal para distribuir los datos de mejor manera en la base de datos:
+
+ 
+
 # Apache Spark
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/spark_logo.png)
