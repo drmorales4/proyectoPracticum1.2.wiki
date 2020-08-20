@@ -6,8 +6,8 @@
 
 > > > > > > > > > ## Integrantes:
 
-> > > > > > > > ### * Ricardo Freire
 > > > > > > > > ### * Nohelia Ludeña
+> > > > > > > > ### * Ricardo Freire
 > > > > > > > > ### * Daniel Medina
 > > > > > > > > ### * David Morales 
 
