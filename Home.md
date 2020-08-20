@@ -19,7 +19,9 @@
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/mysql_logo.jpg)
 
-MySQL es el sistema de gestión de bases de datos relacional más extendido en la actualidad al estar basada en código abierto. Desarrollado originalmente por MySQL AB, fue adquirida por Sun MicroSystems en 2008 y esta su vez comprada por Oracle Corporation en 2010, la cual ya era dueña de un motor propio InnoDB para MySQL.
+MySQL es un sistema de gestión de base de datos de código abierto, basado en lenguaje de consulta estructurado (SQL) para bases de datos relacionales, como también para administrar todos estos datos sin apenas complicaciones gracias a su interfaz visual y a todas las opciones y herramientas de las que dispone. Así, MySQL no es más que una aplicación que permite gestionar archivos llamados de bases de datos.
+
+Desarrollado originalmente por MySQL AB, fue adquirida por Sun MicroSystems en 2008 y esta su vez comprada por Oracle Corporation en 2010, la cual ya era dueña de un motor propio InnoDB para MySQL.
 
 MySQL es un sistema de gestión de bases de datos que cuenta con una doble licencia. Por una parte es de código abierto, pero por otra, cuenta con una versión comercial gestionada por la compañía Oracle.
 
