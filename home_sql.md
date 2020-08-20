@@ -16,6 +16,22 @@
 ## Loja - Ecuador
 
 
+# Objetivos 
+
+## Objetivos generales: ​
+
+* Creación de una base de datos usando las herramientas propuestas .​
+
+* Analizar los datos de la misma. ​
+
+## Objetivos específicos​
+
+* Modelados de la base de datos.​
+
+* Utilizar las herramientas MySQL server, wordbench, apache spark, zeppelin.
+
+
+
 # MySQL
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/mysql_logo.jpg)
