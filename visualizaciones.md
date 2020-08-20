@@ -44,16 +44,7 @@ En la siguiente imagen se pude observar un ejemplo de la estructura de un datafr
 
  
 
-# Resilient Distributed Datasets (RDD)
 
-![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/rdd1.png)
-
-Uno de los pilares base de Apache Spark, los Resilient Distributed Datasets (RDD), se tratan de datasets tolerantes a fallos, capaces de operar en paralelo (esta es la razón por la que son uno de los pilares base de Spark, ya que Spark, se basa principalmente en procesos paralelizados). 
-
-### Características
-* Los RDD son un tipo de estructura de Spark
-* No son mutables, es decir, si deseamos realizar una operación sobre un RDD, tendremos obligatoriamente que generar uno nuevo (Para evitar problemas de ineficiencia no se crean copias de los datos, si no grafos tipo DAG, que almacenan todas las funciones de edición sobre un RDD).
-* Los RDD están particionados en los distintos nodos del clúster, ya que Apache Spark se suele instalar en un clúster o conjunto de máquinas, por lo que esos RRDs se encuentran distribuidos sobre esas máquinas. Con ello se consigue la tolerancia a fallos, porque si falla una máquina tenemos el fichero en otras máquinas.
 
 # Visualizaciones
 ### Vista de todas las etinas con la cantidad de personas por etnias
