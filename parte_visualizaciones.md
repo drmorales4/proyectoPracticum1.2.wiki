@@ -67,7 +67,7 @@ Por la forma en que las personas procesan la información, el uso de diagramas o
 
 Mediante el uso de representaciones gráficas de información de negocios, las empresas pueden ver grandes cantidades de datos de formas claras y cohesivas, y sacar conclusiones a partir de esa información. Y puesto que es considerablemente más rápido analizar información en formato gráfico que información en hojas de cálculo, las empresas pueden abordar problemas o responder a preguntas de una manera más oportuna.
 
-## Ventajas y beneficios de visualización de datos
+## Ventajas de visualización de Datos
 La visualización de datos es una alternativa de arte visual que atrae nuestra atención y la dirige hacia el mensaje. Cuando vemos un gráfico, rápidamente identificamos las tendencias y los valores atípicos. Si podemos observar la información, nos resulta más fácil asimilarla. 
 
 La facilidad para interaccionar con la información, gráficos dinámicos, combinando colores, tamaños, mapas, en múltiples formas de visualización. 
