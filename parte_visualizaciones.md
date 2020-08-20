@@ -163,14 +163,8 @@ group by genero;`
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/11.jpeg)
 
-### (sin titulo)
-`SELECT genero, avg(CAST(ingreso_laboral AS UNSIGNED)) as promedio
-from practicum.persona
-group by genero;`
 
-![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/12.jpeg)
-
-### (sin titulo)
+### Promedio de ingreso laboral por genero
 `SELECT genero, avg(CAST(ingreso_laboral AS UNSIGNED)) as promedio
 from practicum.persona
 group by genero;`
@@ -186,7 +180,7 @@ group by genero;`
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/14.jpeg)
 
-### maximo de ingreso laboral segun el genero en Loja
+### Maximo de ingreso laboral segun el genero en Loja
 `SELECT genero, max(CAST(ingreso_laboral AS UNSIGNED)) as "Maximo"
 FROM practicum.persona e
 JOIN practicum.provincia p ON (e.provincia = p.provincia)
@@ -195,7 +189,7 @@ group by genero;`
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/15.jpeg)
 
-### (sin titulo)
+### Ingreso laboral minimo y maximo segun la Condicion de actividad en la provincia de Loja
 `Select condicion_actividad, min(CAST((ingreso_laboral) AS UNSIGNED)) as "Min", max(CAST((ingreso_laboral) AS UNSIGNED)) as "Max"
 FROM practicum.persona e
 JOIN practicum.provincia p ON (e.provincia = p.provincia)
