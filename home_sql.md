@@ -1,19 +1,19 @@
-> > # _**Universidad Tecnica Particular de loja**_
-> > > > > > > > ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/logo1_UTPL.jpg)
-> > > > > ## Ciencias de la Computacion
-> > > > > >## Practicum 1.2
-> > > > > ## Proyecto Segundo Bimestre
+# _**Universidad Tecnica Particular de loja**_
+ ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/logo1_UTPL.jpg)
+## Ciencias de la Computacion
+## Practicum 1.2
+## Proyecto Segundo Bimestre
 
-> > > > > > > > > ## Integrantes:
+## Integrantes:
 
-> > > > > > > > ### * Nohelia Ludeña
-> > > > > > > > ### * Ricardo Freire
-> > > > > > > > ### * Daniel Medina
-> > > > > > > > ### * David Morales 
+### * Nohelia Ludeña
+### * Ricardo Freire
+### * Daniel Medina
+### * David Morales 
 
-> ## Período académico abril 2020 – agosto 2020 
-> > > > > > > > > ## Loja - Ecuador
-> 
+## Período académico abril 2020 – agosto 2020 
+## Loja - Ecuador
+
 
 # MySQL
 
