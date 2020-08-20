@@ -76,33 +76,25 @@ La facilidad para interaccionar con la información, gráficos dinámicos, combi
 
 ## Visualizaciones
 ### Vista de todas las etinas con la cantidad de personas por etnias
-`select etnia, count(etnia) AS "Total de personas"`
-
-`from practicum.persona`
-
-`group by etnia;`
+`select etnia, count(etnia) AS "Total de personas"
+from practicum.persona
+group by etnia;`
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/1.jpeg)
 
 ### Edad promedio de etnia (usando cast)
-`select etnia, CAST(avg(edad) AS UNSIGNED) AS "Edad promedio"`
-
-`from practicum.persona`
-
-`group by etnia;`
+`select etnia, CAST(avg(edad) AS UNSIGNED) AS "Edad promedio"
+from practicum.persona
+group by etnia;`
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/2.jpeg)
 
 ### Conteo de union libre por tipo de etnia
-`select etnia, estado_civil, count(estado_civil) AS "Personas casadas"`
-
-`from practicum.persona`
-
-`where estado_civil = "Union libre"`
-
-`group by etnia`
-
-`order by etnia desc;`
+`select etnia, estado_civil, count(estado_civil) AS "Personas casadas"
+from practicum.persona
+where estado_civil = "Union libre"
+group by etnia
+order by etnia desc;`
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/3.jpeg)
 
