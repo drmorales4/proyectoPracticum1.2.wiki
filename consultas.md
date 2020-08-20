@@ -108,4 +108,76 @@
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/consultas/10.jpeg)
 
+### Promedio de edad en la provincia de Loja segun el genero
+`SELECT genero, round(avg(edad)) as "Promedio de edad en la pronvicia de Loja"`
+
+`FROM practicum.persona e`
+
+`JOIN practicum.provincia p ON (e.provincia = p.provincia)`
+
+`WHERE p.nombreProvincia = 'LOJA'`
+
+`group by genero;`
+
+
+
 ### 
+`SELECT genero, avg(CAST(ingreso_laboral AS UNSIGNED)) as promedio`
+
+`from practicum.persona`
+
+`group by genero;`
+
+
+
+### 
+`SELECT genero, avg(CAST(ingreso_laboral AS UNSIGNED)) as promedio`
+
+`from practicum.persona`
+
+`group by genero;`
+
+
+
+### Promedio de ingreso laboral segun el genero en Loja
+`SELECT genero, avg(CAST(ingreso_laboral AS UNSIGNED)) as "Promedio"`
+
+`FROM practicum.persona e`
+
+`JOIN practicum.provincia p ON (e.provincia = p.provincia)`
+
+`WHERE p.nombreProvincia = 'LOJA'`
+
+`group by genero;`
+
+
+
+### maximo de ingreso laboral segun el genero en Loja
+`SELECT genero, max(CAST(ingreso_laboral AS UNSIGNED)) as "Maximo"`
+
+`FROM practicum.persona e`
+
+`JOIN practicum.provincia p ON (e.provincia = p.provincia)`
+
+`WHERE p.nombreProvincia = 'LOJA'`
+
+`group by genero;`
+
+
+
+### 
+`Select condicion_actividad, min(CAST((ingreso_laboral) AS UNSIGNED)) as "Min", max(CAST((ingreso_laboral) AS UNSIGNED)) as "Max"`
+
+`FROM practicum.persona e`
+
+`JOIN practicum.provincia p ON (e.provincia = p.provincia)`
+
+`WHERE p.nombreProvincia = 'LOJA'`
+
+`group by condicion_actividad`
+
+`order by condicion_actividad;`
+
+
+
+# 
