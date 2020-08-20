@@ -45,7 +45,7 @@ En la siguiente imagen se pude observar un ejemplo de la estructura de un datafr
  # Análisis exploratorio de datos
 El análisis exploratorio de datos (EDA: Exploratory Data Analysis) o estadística descriptiva es un paso previo e imprescindible a la hora de comprender los datos con los que se va a trabajar y altamente recomendable para una correcta metodología de investigación. Es el tratamiento estadístico al que se someten las muestras recogidas durante un proceso de investigación en cualquier campo científico.
 
-
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/eda1.jpg)
 
 ## Para que Sirve
 El objetivo de este análisis es explorar, describir, resumir y visualizar la naturaleza de los datos recogidos en las variables aleatorias del proyecto o investigación de interés, mediante la aplicación de técnicas simples de resumen de datos y métodos gráficos sin asumir asunciones para su interpretación.
