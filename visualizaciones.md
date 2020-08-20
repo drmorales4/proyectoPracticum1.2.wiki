@@ -54,7 +54,27 @@ Dicho análisis se basa en gráficos y estadísticos que permiten explorar la di
 
 
 
-# Visualizaciones
+# Análisis y visualización
+
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/analisis1.jpg)
+
+La visualización de datos es la representación gráfica de información y datos, o es el proceso de búsqueda, interpretación, contraste y comparación de datos que permite un conocimiento en profundidad y detalle de los mismos de tal forma que se transformen en información comprensible para el usuario. Al utilizar elementos visuales como barras, cuadros, gráficos y mapas, etc. Las herramientas de visualización de datos proporcionan una manera accesible de ver y comprender tendencias, valores atípicos y patrones en los datos.
+
+En el mundo del big data, las herramientas y tecnologías de visualización de datos son esenciales para analizar grandes cantidades de información y tomar decisiones basadas en los datos. Las visualizaciones de datos hechas correctamente ofrecen información clave sobre conjuntos de datos complicados de maneras que son significativas e intuitivas.
+
+## Importancia
+Por la forma en que las personas procesan la información, el uso de diagramas o gráficas para visualizar grandes cantidades de datos complejos es más fácil que verlos, por ejemplo, en hojas de cálculo o reportes.
+
+Mediante el uso de representaciones gráficas de información de negocios, las empresas pueden ver grandes cantidades de datos de formas claras y cohesivas, y sacar conclusiones a partir de esa información. Y puesto que es considerablemente más rápido analizar información en formato gráfico que información en hojas de cálculo, las empresas pueden abordar problemas o responder a preguntas de una manera más oportuna.
+
+## Ventajas y beneficios de visualización de datos
+La visualización de datos es una alternativa de arte visual que atrae nuestra atención y la dirige hacia el mensaje. Cuando vemos un gráfico, rápidamente identificamos las tendencias y los valores atípicos. Si podemos observar la información, nos resulta más fácil asimilarla. 
+
+La facilidad para interaccionar con la información, gráficos dinámicos, combinando colores, tamaños, mapas, en múltiples formas de visualización. 
+
+![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/visualizaciones1.PNG)
+
+## Visualizaciones
 ### Vista de todas las etinas con la cantidad de personas por etnias
 `select etnia, count(etnia) AS "Total de personas"`
 
