@@ -1,5 +1,7 @@
 # _**Universidad Tecnica Particular de loja**_
-> ![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/logo1_UTPL.jpg)
+>
+***
+![](https://github.com/drmorales4/proyectoBIM2_PAvanzada2020/blob/master/images/logo1_UTPL.jpg)
 ## Ciencias de la Computacion
 ## Practicum 1.2
 ## Proyecto Segundo Bimestre
@@ -70,3 +72,5 @@ El uso de xampp para inserta todos los datos del archivo CSV, este proceso duro 
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/importar.PNG)
 
+
+***
