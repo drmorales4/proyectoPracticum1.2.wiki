@@ -36,6 +36,13 @@
 
 
 
+
+
+# Introducción
+Para este proyecto de Practicum 1.2 se nos solicitó la creación de una base de datos usando Mysql y su respectivo análisis, para ello se nos dio un base de datos en formato csv “Datos_ENEMDU_PEA_v2” perteneciente a una encuesta del año 2015 hasta el 2019, conteniendo atributos como id_Persona, anio, mes, provincial, cantón, area, genero, edad, estado_civil, nivel_de_instruccion, etnia, ingreso_laboral, condicion_actividad, sectorización, grupo_ocupacion,  rama_actividad, factor_expansion, todo los datos recogidos por la encuesta antes mencionada, todos estos datos tuvieron que ser ingresados en la base anteriormente mencionada.
+
+
+
 # MySQL
 
 ![](https://github.com/drmorales4/proyectoPracticum1.2/blob/master/images/mysql_logo.jpg)
